@@ -6,13 +6,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash /c/Users/mcwiz/Projects/nec2017-analyzer/.claude/hooks/secret-guard.sh",
+            "command": "bash //wsl.localhost/Ubuntu/home/mcwiz/Projects/nec2017-analyzer/.claude/hooks/secret-guard.sh",
             "timeout": 5,
             "description": "Secret File Guard (blocks access to .env, credentials)"
           },
           {
             "type": "command",
-            "command": "bash /c/Users/mcwiz/Projects/nec2017-analyzer/.claude/hooks/bash-gate.sh",
+            "command": "bash //wsl.localhost/Ubuntu/home/mcwiz/Projects/nec2017-analyzer/.claude/hooks/bash-gate.sh",
             "timeout": 5,
             "description": "Bash Command Gate (blocks &&, |, ;)"
           }
